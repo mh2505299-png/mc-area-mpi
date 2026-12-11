@@ -3,13 +3,13 @@
 Estimating the area of an irregular shape in an image by random sampling, split across MPI ranks and combined with `Reduce`.
 
 
+
 ## Team
 | Name | Student ID | GitHub |
 |------|-----------|--------|
-| Mahmoud Yossry | TODO | TODO |
-| Mostafa Mohamed Abdelnabi | TODO | TODO |
-| Abdo El Attar | TODO | TODO |
-| Youssef Gomaa | TODO | TODO |
+| Mahmoud Yossry | TODO | MahmoudYousry4 |
+| Mostafa Mohamed Abdelnabi | TODO | Muztafa-del |
+| Youssef Gomaa | TODO | youdevgomaa |
 | Mohamed Hany | TODO | mh2505299-png |
 | Mohamed Alshafei | TODO | TODO |
 
