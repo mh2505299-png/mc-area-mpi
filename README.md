@@ -2,13 +2,16 @@
 
 Estimating the area of an irregular shape in an image by random sampling, split across MPI ranks and combined with `Reduce`.
 
+
 ## Team
 | Name | Student ID | GitHub |
 |------|-----------|--------|
-| Youssef Gomaa | TODO | mh2505299-png |
-| Mostafa (full name TODO) | TODO | TODO |
-| Abdou El-Attar | TODO | TODO |
-| Mohamed Hany | TODO | TODO |
+| Mahmoud Yossry | TODO | TODO |
+| Mostafa Mohamed Abdelnabi | TODO | TODO |
+| Abdo El Attar | TODO | TODO |
+| Youssef Gomaa | TODO | TODO |
+| Mohamed Hany | TODO | mh2505299-png |
+| Mohamed Alshafei | TODO | TODO |
 
 ## Problem
 Measuring irregular areas from images (lakes, farmland, regions in a scan) where no formula exists. We estimate the area of a black shape by throwing N random points: area ~= (hits / N) x (H x W).
