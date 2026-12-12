@@ -8,10 +8,10 @@ Estimating the area of an irregular shape in an image by random sampling, split 
 | Name | Student ID | GitHub |
 |------|-----------|--------|
 | Mahmoud Yossry | TODO | MahmoudYousry4 |
-| Mostafa Mohamed Abdelnabi | TODO | Muztafa-del |
+| Mostafa Mohamed Abdelnaby | TODO | Muztafa-del |
 | Youssef Gomaa | TODO | youdevgomaa |
 | Mohamed Hany | TODO | mh2505299-png |
-| Mohamed Alshafei | TODO | TODO |
+| Mohamed Elshafei | TODO | mohamedalshafei88-design|
 
 ## Problem
 Measuring irregular areas from images (lakes, farmland, regions in a scan) where no formula exists. We estimate the area of a black shape by throwing N random points: area ~= (hits / N) x (H x W).
