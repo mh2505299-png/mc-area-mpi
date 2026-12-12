@@ -1,0 +1,14 @@
+experiment,x,value
+error_vs_N,10000,1.4854%
+error_vs_N,100000,0.4420%
+error_vs_N,1000000,0.1688%
+error_vs_N,10000000,0.0480%
+error_vs_N,100000000,0.0139%
+speedup_time_s,1,2.06
+speedup_time_s,2,1.23
+speedup_time_s,3,0.73
+speedup_time_s,4,0.88
+speedup_time_s,5,0.74
+speedup_time_s,6,0.69
+speedup_time_s,7,0.91
+speedup_time_s,8,0.93
